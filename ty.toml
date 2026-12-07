@@ -1,2 +1,5 @@
+[environment]
+python = ".venv/bin/python"
+
 [rules]
 invalid-dataclass-field-order = "ignore"
