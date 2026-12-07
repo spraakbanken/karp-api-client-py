@@ -1,0 +1,2 @@
+[rules]
+invalid-dataclass-field-order = "ignore"

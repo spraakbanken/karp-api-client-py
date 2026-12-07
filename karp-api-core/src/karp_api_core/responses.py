@@ -1,16 +1,13 @@
 """Responses."""
 
-import typing as t
 from collections.abc import MutableMapping
 from http import HTTPStatus
 
 import attrs
 
-T = t.TypeVar("T")
-
 
 @attrs.define
-class Response(t.Generic[T]):
+class Response[T]:
     """A response from an endpoint."""
 
     status_code: HTTPStatus

@@ -49,11 +49,8 @@ class File:
         return self.file_name, self.payload, self.mime_type
 
 
-T = t.TypeVar("T")
-
-
 @attrs.define
-class Response(t.Generic[T]):
+class Response[T]:
     """A response from an endpoint."""
 
     status_code: HTTPStatus

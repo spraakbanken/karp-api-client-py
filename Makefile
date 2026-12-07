@@ -26,7 +26,7 @@ help:
 
 
 PLATFORM := `uname -o`
-PROJECT_SRC := src
+PROJECT_SRC := src karp-search-api-client karp-red-api-client karp-api-core
 
 ifeq (${VIRTUAL_ENV},)
   VENV_NAME = .venv
